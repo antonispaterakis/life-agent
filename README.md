@@ -2,7 +2,7 @@
 
 A personal Telegram bot that acts as a single-owner assistant: it tracks tasks, chats with you via Gemini, syncs with Google Calendar/Tasks, and proactively nudges you on a schedule.
 
-> **Status:** active personal project.
+> **Status:** inactive prototype. These setup notes document how it worked; this is not a running service.
 
 ## What it does
 
